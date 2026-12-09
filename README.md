@@ -356,6 +356,8 @@ for Frame Interpolation</a></td><td align="center">CVPR</td><td align="center">2
 </tr>
 </thead>
 <tbody>
+<tr><td align="left"><a href="https://proceedings.mlr.press/v306/ding26t.html">SpeedVFI: One-step Diffusion for Efficient Video Frame Interpolation</a></td><td align="center">ICML</td><td align="center">2026</td></tr>
+<tr><td align="left"><a href="https://doi.org/10.1109/TIP.2026.3700881">Semantic Frame Interpolation</a></td><td align="center">TIP</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://link.springer.com/article/10.1007/s11432-025-4920-3">Motion-aware generative frame interpolation</a></td><td align="center">Science China Information Sciences</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://ieeexplore.ieee.org/document/11724590">MotionDreamer: Generating Continuous Intermediate Motions for Complex Motion Interpolation</a></td><td align="center">TIP</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://arxiv.org/pdf/2610.13187">Destination-Conditioned Adaptation with Semantic-Geometric Alignment for Generative Inbetweening</a></td><td align="center">arXiv</td><td align="center">2026</td></tr>
@@ -547,6 +549,8 @@ from Visual Dynamics</a></td><td align="center">arXiv</td><td align="center">202
 </tr>
 </thead>
 <tbody>
+<tr><td align="left"><a href="https://doi.org/10.1145/3799902.3811151">LongE2V: Long-Horizon Event-based Video Reconstruction, Prediction, and Frame Interpolation with Video Diffusion Models</a></td><td align="center">SIGGRAPH</td><td align="center">2026</td></tr>
+<tr><td align="left"><a href="https://doi.org/10.1109/TIP.2026.3733669">EventDiff: A Unified and Efficient Diffusion Model Framework for Event-Based Video Frame Interpolation</a></td><td align="center">TIP</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://arxiv.org/abs/2606.24282">UniRED: Unified RGB-D Video Frame Interpolation with Event Guidance</a></td><td align="center">arXiv</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Fu_One-Shot_Flow_Any-Time_Frame_A_Bidirectional_Warping_Framework_for_Event-Based_CVPR_2026_paper.pdf">One-Shot Flow, Any-Time Frame: A Bidirectional Warping Framework for Event-Based Video Frame Interpolation</a></td><td align="center">CVPR</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/27.pdf">TETO: Tracking Events with Teacher Observation for Real-World Motion Understanding</a></td><td align="center">ECCV</td><td align="center">2026</td></tr>
@@ -633,6 +637,7 @@ from Visual Dynamics</a></td><td align="center">arXiv</td><td align="center">202
 </tr>
 </thead>
 <tbody>
+<tr><td align="left"><a href="https://link.springer.com/article/10.1007/s11263-026-03034-4">HR-INR: Continuous Space-Time Video Super-Resolution via Event Camera</a></td><td align="center">IJCV</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Park_C2-STVSR_Correlation-Guided_Continuous_Spatial-Temporal_Video_Super-Resolution_CVPRW_2026_paper.pdf">C2-STVSR: Correlation-guided Continuous Spatial-Temporal Video Super-Resolution</a></td><td align="center">arXiv</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://arxiv.org/pdf/2506.03892">Joint Video Enhancement with Deblurring, Super-Resolution, and Frame Interpolation Network</a></td><td align="center">arXiv</td><td align="center">2025</td></tr>
 <tr><td align="left"><a href="https://arxiv.org/pdf/2509.26325">Continuous Space-Time Video Super-Resolution with 3D Fourier Fields</a></td><td align="center">arXiv</td><td align="center">2025</td></tr>
