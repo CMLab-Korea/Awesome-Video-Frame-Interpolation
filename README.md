@@ -356,6 +356,7 @@ for Frame Interpolation</a></td><td align="center">CVPR</td><td align="center">2
 </tr>
 </thead>
 <tbody>
+<tr><td align="left"><a href="https://openreview.net/forum?id=j5oO6647Tp">ABCD: Any-Subset Autoregressive Bridges in Continuous Time and Space via Non-Markovian Diffusion</a></td><td align="center">NeurIPS</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://proceedings.mlr.press/v306/ding26t.html">SpeedVFI: One-step Diffusion for Efficient Video Frame Interpolation</a></td><td align="center">ICML</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://doi.org/10.1109/TIP.2026.3700881">Semantic Frame Interpolation</a></td><td align="center">TIP</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://link.springer.com/article/10.1007/s11432-025-4920-3">Motion-aware generative frame interpolation</a></td><td align="center">Science China Information Sciences</td><td align="center">2026</td></tr>
@@ -549,6 +550,7 @@ from Visual Dynamics</a></td><td align="center">arXiv</td><td align="center">202
 </tr>
 </thead>
 <tbody>
+<tr><td align="left"><a href="https://ieeexplore.ieee.org/document/11804772/">UniE2F: A Unified Diffusion Framework for Event-to-Frame Reconstruction With Video Foundation Models</a></td><td align="center">TIP</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://doi.org/10.1145/3799902.3811151">LongE2V: Long-Horizon Event-based Video Reconstruction, Prediction, and Frame Interpolation with Video Diffusion Models</a></td><td align="center">SIGGRAPH</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://doi.org/10.1109/TIP.2026.3733669">EventDiff: A Unified and Efficient Diffusion Model Framework for Event-Based Video Frame Interpolation</a></td><td align="center">TIP</td><td align="center">2026</td></tr>
 <tr><td align="left"><a href="https://arxiv.org/abs/2606.24282">UniRED: Unified RGB-D Video Frame Interpolation with Event Guidance</a></td><td align="center">arXiv</td><td align="center">2026</td></tr>
